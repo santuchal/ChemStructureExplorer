@@ -1,0 +1,16 @@
+name: chemstructure
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit=2026.03.3
+  - streamlit>=1.59,<1.60
+  - pandas>=2.2
+  - numpy>=2.0
+  - requests>=2.32
+  - pillow>=10.4
+  - pytest>=8.3
+  - pip
+  - pip:
+      - py3Dmol>=2.5
+
